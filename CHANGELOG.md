@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Reference facts through `ansible_facts` instead of top-level `ansible_*` variables (`INJECT_FACTS_AS_VARS` deprecation in ansible-core 2.20+)
+
 ## v2.5.3
 
 *Released: December 4th 2025*
